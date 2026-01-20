@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Alex Styles is a graphic designer crafting bold, human-centered brand stories and digital experiences."
+    />
+    <meta property="og:title" content="Alex Styles - Graphic Designer" />
+    <meta
+      property="og:description"
+      content="Explore the latest brand systems, editorial layouts, and digital campaigns from Alex Styles."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://alexstylesportfolio.example.com" />
+    <meta property="og:image" content="assets/img/project-placeholder.svg" />
+    <title>Alex Styles - Graphic Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="shell">
+        <div class="header__inner">
+          <a class="logo" href="#top" aria-label="Alex Styles home" data-scroll="top">Alex Styles</a>
+          <nav class="primary-nav" aria-label="Primary">
+            <a href="#about">About</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <a class="btn btn--ghost tooltip-trigger" href="#contact" data-tooltip-trigger data-tooltip-id="cta-tooltip" aria-describedby="cta-tooltip">Let's work</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-pad" aria-labelledby="hero-title">
+        <div class="shell hero__grid">
+          <div class="hero__content">
+            <p class="eyebrow">Portfolio 2026</p>
+            <h1 id="hero-title">Designing identities with confident typography and purposeful color.</h1>
+            <p class="lede">
+              I help thoughtful brands turn complex ideas into bold visuals. From brand systems to editorial layouts, every
+              detail is crafted for clarity, feeling, and function.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contact">Start a project</a>
+              <button class="btn btn--primary tooltip-trigger" type="button" data-scroll="portfolio" data-tooltip-trigger data-tooltip-id="scroll-tooltip" data-tooltip-offset="6" aria-describedby="scroll-tooltip">
+                See selected work
+              </button>
+            </div>
+            <ul class="hero__metrics reveal-on-scroll" aria-label="Key stats">
+              <li><span>12+</span>Years crafting visuals</li>
+              <li><span>80</span>Brand systems launched</li>
+              <li><span>32</span>International campaigns</li>
+            </ul>
+          </div>
+          <div class="hero__visual">
+            <img src="assets/img/portrait-placeholder.svg" alt="Abstract illustration representing Alex Styles" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="about" aria-labelledby="about-title">
+        <div class="shell about__grid">
+          <div class="about__media" aria-hidden="true">
+            <div class="media-card">
+              <img src="assets/img/portrait-placeholder.svg" alt="" loading="lazy" />
+            </div>
+          </div>
+          <div class="about__body">
+            <p class="eyebrow">About Alex</p>
+            <h2 id="about-title">Strategy-first designer with a love for tactile details.</h2>
+            <p>
+              I specialize in building multi-channel brand systems that feel as good as they function. Every engagement begins
+              with research-backed strategy and ends with a style language teams can adopt with ease.
+            </p>
+            <p>
+              My toolkit spans typography, layout systems, and art direction for editorial, experiential, and digital campaigns.
+              I thrive collaborating with product teams, writers, and photographers to keep narratives cohesive.
+            </p>
+            <ul class="about__list">
+              <li>Brand identities & campaign systems</li>
+              <li>Print & editorial direction</li>
+              <li>Presentation and pitch storytelling</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio section-pad" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="shell">
+          <div class="section-heading">
+            <p class="eyebrow">Selected Work</p>
+            <h2 id="portfolio-title">A snapshot of recent collaborations.</h2>
+          </div>
+          <div class="portfolio__grid grid-responsive">
+            <article class="project-card reveal-on-scroll">
+              <figure class="project-card__media">
+                <img src="assets/img/project-placeholder.svg" alt="Brand identity concept for Northwind" loading="lazy" />
+              </figure>
+              <div class="project-card__body">
+                <p class="project-card__category">Brand Identity</p>
+                <h3>Northwind Rebrand</h3>
+                <p>Developed a modular typography system and tone-on-tone palette for a global logistics leader.</p>
+                <button
+                  class="project-card__cta btn btn--text"
+                  type="button"
+                  data-modal-trigger
+                  data-modal-target="project-modal"
+                  data-modal-title="Northwind Rebrand"
+                  data-modal-desc="A strategic overhaul translating logistics grit into a modular visual language spanning print, product, and motion."
+                  data-modal-highlights="Discovery workshops across three regions|Typographic grid and iconography toolkit|Rollout playbook for marketing + product"
+                  data-modal-image="assets/img/project-placeholder.svg"
+                  data-modal-image-alt="Detail from the Northwind identity system"
+                >
+                  View details
+                </button>
+              </div>
+            </article>
+
+            <article class="project-card reveal-on-scroll">
+              <figure class="project-card__media">
+                <img src="assets/img/project-placeholder.svg" alt="Magazine spread for Atelier" loading="lazy" />
+              </figure>
+              <div class="project-card__body">
+                <p class="project-card__category">Editorial</p>
+                <h3>Atelier Annual</h3>
+                <p>Directed art for a 120-page print publication with tactile finishes and interactive AR layers.</p>
+                <button
+                  class="project-card__cta btn btn--text"
+                  type="button"
+                  data-modal-trigger
+                  data-modal-target="project-modal"
+                  data-modal-title="Atelier Annual"
+                  data-modal-desc="Editorial direction for a tactile art-and-design yearbook featuring layered print finishes and AR enhancements."
+                  data-modal-highlights="Art-directed 18 photo shoots|Developed 120-page grid + typography kit|Coordinated AR markers tied to print spreads"
+                  data-modal-image="assets/img/project-placeholder.svg"
+                  data-modal-image-alt="Atelier Annual magazine spread"
+                >
+                  View details
+                </button>
+              </div>
+            </article>
+
+            <article class="project-card reveal-on-scroll">
+              <figure class="project-card__media">
+                <img src="assets/img/project-placeholder.svg" alt="Mobile UI showcasing the Lumen app" loading="lazy" />
+              </figure>
+              <div class="project-card__body">
+                <p class="project-card__category">Product Design</p>
+                <h3>Lumen Health</h3>
+                <p>Crafted a soothing UI kit and icon library to help patients navigate care journeys with ease.</p>
+                <button
+                  class="project-card__cta btn btn--text"
+                  type="button"
+                  data-modal-trigger
+                  data-modal-target="project-modal"
+                  data-modal-title="Lumen Health"
+                  data-modal-desc="Calming product UI for a telehealth startup with an accompanying icon + illustration library."
+                  data-modal-highlights="Crafted 40+ reusable UI components|Accessibility-first color + type tokens|Illustrated onboarding flow with motion specs"
+                  data-modal-image="assets/img/project-placeholder.svg"
+                  data-modal-image-alt="Lumen Health mobile UI"
+                >
+                  View details
+                </button>
+              </div>
+            </article>
+
+            <article class="project-card reveal-on-scroll">
+              <figure class="project-card__media">
+                <img src="assets/img/project-placeholder.svg" alt="Environmental graphics for Mondo Summit" loading="lazy" />
+              </figure>
+              <div class="project-card__body">
+                <p class="project-card__category">Experiential</p>
+                <h3>Mondo Summit</h3>
+                <p>Designed large-scale environmental graphics and wayfinding for a global innovation summit.</p>
+                <button
+                  class="project-card__cta btn btn--text"
+                  type="button"
+                  data-modal-trigger
+                  data-modal-target="project-modal"
+                  data-modal-title="Mondo Summit"
+                  data-modal-desc="Immersive environmental graphics and wayfinding for a three-day innovation summit."
+                  data-modal-highlights="Site walk + signage audit|Large-scale typographic murals and stage backdrops|Modular wayfinding kit for staff reuse"
+                  data-modal-image="assets/img/project-placeholder.svg"
+                  data-modal-image-alt="Mondo Summit environmental graphics"
+                >
+                  View details
+                </button>
+              </div>
+            </article>
+
+            <article class="project-card reveal-on-scroll">
+              <figure class="project-card__media">
+                <img src="assets/img/project-placeholder.svg" alt="Packaging mockups for Bloom" loading="lazy" />
+              </figure>
+              <div class="project-card__body">
+                <p class="project-card__category">Packaging</p>
+                <h3>Bloom Ritual Set</h3>
+                <p>Introduced a tactile packaging system with embossed finishes for a boutique skincare line.</p>
+                <button
+                  class="project-card__cta btn btn--text"
+                  type="button"
+                  data-modal-trigger
+                  data-modal-target="project-modal"
+                  data-modal-title="Bloom Ritual Set"
+                  data-modal-desc="Premium packaging refresh introducing tactile papers, embossing, and a reusable insert system."
+                  data-modal-highlights="Sourced FSC-certified papers|Developed emboss + foil production files|Created unboxing storyboard for campaign"
+                  data-modal-image="assets/img/project-placeholder.svg"
+                  data-modal-image-alt="Bloom skincare packaging concept"
+                >
+                  View details
+                </button>
+              </div>
+            </article>
+
+            <article class="project-card reveal-on-scroll">
+              <figure class="project-card__media">
+                <img src="assets/img/project-placeholder.svg" alt="Campaign visuals for Halo" loading="lazy" />
+              </figure>
+              <div class="project-card__body">
+                <p class="project-card__category">Campaign</p>
+                <h3>Halo Launch</h3>
+                <p>Led concept-to-production for a multi-market campaign spanning film, OOH, and product imagery.</p>
+                <button
+                  class="project-card__cta btn btn--text"
+                  type="button"
+                  data-modal-trigger
+                  data-modal-target="project-modal"
+                  data-modal-title="Halo Launch"
+                  data-modal-desc="Global product launch spanning film, outdoor, and digital placements with a unified art direction system."
+                  data-modal-highlights="Storyboarded hero film + cutdowns|Designed OOH toolkit for five markets|Delivered social-ready templates + motion cues"
+                  data-modal-image="assets/img/project-placeholder.svg"
+                  data-modal-image-alt="Halo launch campaign collage"
+                >
+                  View details
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="shell contact__grid">
+          <div class="contact__intro">
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Let's build something remarkable.</h2>
+            <p>
+              Send a short brief and I'll respond within two business days with availability, timeline estimates, and the
+              ideal collaboration model.
+            </p>
+            <ul class="contact__details flow-stack" aria-label="Contact details">
+              <li><span>Email</span><a href="mailto:hello@alexstyles.studio">hello@alexstyles.studio</a></li>
+              <li><span>Social</span><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a></li>
+              <li><span>Dribbble</span><a href="https://dribbble.com/" target="_blank" rel="noreferrer">Latest shots</a></li>
+            </ul>
+          </div>
+          <form class="contact__form reveal-on-scroll" aria-describedby="contact-helper">
+            <label class="form-field">
+              <span>Name*</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label class="form-field">
+              <span>Email*</span>
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label class="form-field">
+              <span>Project details</span>
+              <textarea name="message" rows="5" placeholder="Tell me about your goals, timeline, and success metrics."></textarea>
+            </label>
+            <p id="contact-helper">By submitting, you agree to be contacted about your inquiry.</p>
+            <button class="btn btn--primary" type="submit">Send message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer__grid">
+        <p>&copy; <span data-year></span> Alex Styles. Crafted with intention.</p>
+        <div class="footer__links">
+          <a href="https://www.behance.net/" target="_blank" rel="noreferrer">Behance</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="#top" data-scroll="top">Back to top</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" aria-describedby="project-modal-desc" aria-hidden="true">
+      <div class="modal__backdrop" data-modal-close></div>
+      <div class="modal__dialog" role="document">
+        <button class="modal__close" type="button" aria-label="Close project details" data-modal-close>
+          <span aria-hidden="true">&times;</span>
+        </button>
+        <div class="modal__media">
+          <img src="assets/img/project-placeholder.svg" alt="Moodboard for the Northwind rebrand" loading="lazy" data-modal-field="image" />
+        </div>
+        <div class="modal__body">
+          <p class="eyebrow">Case Study</p>
+          <h2 id="project-modal-title" data-modal-field="title">Northwind Rebrand</h2>
+          <p id="project-modal-desc" data-modal-field="desc">
+            A strategy-first identity refresh translating Northwind's logistics expertise into a modular typographic grid, tactile print moments, and a digital design system ready for future product launches.
+          </p>
+          <ul class="modal__list" data-modal-field="list">
+            <li>3-month collaboration with brand + product teams</li>
+            <li>Delivered full design language system + usage playbook</li>
+            <li>Rolled out across web, mobile, print, and event collateral</li>
+          </ul>
+          <div class="modal__actions">
+            <a class="btn btn--primary" href="#contact" data-modal-close>Start a similar project</a>
+            <button class="btn btn--ghost" type="button" data-modal-close>Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tooltip-layer" aria-live="polite">
+      <div class="tooltip" id="cta-tooltip" role="tooltip" hidden>Replies land in under 48 hours.</div>
+      <div class="tooltip" id="scroll-tooltip" role="tooltip" hidden>Jump directly to featured projects.</div>
+    </div>
+
+    <script src="assets/js/main.js" type="module" defer></script>
+  </body>
+</html>
