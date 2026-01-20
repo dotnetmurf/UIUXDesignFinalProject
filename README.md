@@ -25,7 +25,7 @@ This website presents a polished, responsive portfolio site for Alex Styles, a g
 - Optimized for performance and accessibility
 
 ## Live Demo
-[GitHub Pages Link](#) <!-- Replace with your published URL -->
+[GitHub Pages Link](https://dotnetmurf.github.io/UIUXDesignFinalProject/)
 
 ## Folder Structure
 ```
